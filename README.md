@@ -14,9 +14,6 @@ Dashboard monitoring dibuat di Metabase menggunakan grafik visual (bukan tabel s
 
 - **Tangkapan Layar Dashboard:** `iamaie_dicoding-dashboard1` dan `iamaie_dicoding-dashboard2`
 - **Database Metabase:** `metabase.db.mv.db`
-- **Kredensial Login Metabase:**
-  - **Email:** `adindaintanerlita@gmail.com`
-  - **Password:** `RoronoaZoro30`
 
 ## 3. Solusi Machine Learning & Prototype Streamlit
 Model klasifikasi biner **Logistic Regression** disimpan pada `model/dropout_model.joblib` dan digunakan pada prototipe aplikasi `app.py`.
