@@ -28,6 +28,7 @@ Model klasifikasi biner **Logistic Regression** disimpan pada `model/dropout_mod
      ```bash
      streamlit run app.py
      ```
+  3. link streamlit: https://proyek-akhir-belajar-penerapan-data-science-uzs4f2qsk92taz2fzj.streamlit.app/
 
 ## 4. Berkas Pendukung & Video Demo
 - `app.py` — Aplikasi prototipe prediksi *dropout* berbasis Streamlit.
